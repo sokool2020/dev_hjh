@@ -3,6 +3,6 @@
 int main()
 {
 	printf("hello,git!");
-	printf("hello,git!");
+	printf("hi,git!");
 	return 0;
 }
